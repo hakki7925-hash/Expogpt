@@ -1,0 +1,10 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+group = 'expo.modules.nexus'
+version = '1.0.0'
+android {
+  namespace "expo.modules.nexus"
+  defaultConfig { versionCode 1; versionName "1.0.0" }
+}

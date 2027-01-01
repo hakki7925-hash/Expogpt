@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "NEXUS Game Space",
+    "slug": "nexus-game-space",
+    "version": "1.1.0",
+    "orientation": "default",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.nexus.gamespace",
+      "versionCode": 2,
+      "permissions": [
+        "QUERY_ALL_PACKAGES",
+        "SYSTEM_ALERT_WINDOW",
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_SPECIAL_USE",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "plugins": [],
+    "platforms": ["android"]
+  }
+}
